@@ -1,6 +1,12 @@
 # Advent-Day-3-Hacker-Card
 this project is for day 3 of advent run by Hack Club (https://advent.hackclub.com/app/).
-	The mission assignment is to make a NFC Hackercard based on a template.
+	The mission assignment is to make a NFC Hackercard .
+
+# cool thingos
+- led is located on the "i" of my name
+- stars :P
+- nfc
+- a hole to use it as a pcb badge
 
 # BOM (Bill of materials)
 - LED (`D1`): `C2296`
